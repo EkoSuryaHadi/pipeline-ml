@@ -1,0 +1,112 @@
+# ===================================================================
+# Streamlit Configuration File
+# File location: .streamlit/config.toml
+# ===================================================================
+
+# -------------------------------------------------------------------
+# THEME SETTINGS
+# -------------------------------------------------------------------
+[theme]
+# Primary color for interactive elements (buttons, links, etc.)
+primaryColor = "#FF4B4B"
+
+# Background color for the main content area
+backgroundColor = "#FFFFFF"
+
+# Background color for sidebar and most interactive widgets
+secondaryBackgroundColor = "#F0F2F6"
+
+# Color used for most text
+textColor = "#262730"
+
+# Font family for all text in the app
+# Options: "sans serif", "serif", "monospace"
+font = "sans serif"
+
+# -------------------------------------------------------------------
+# SERVER SETTINGS
+# -------------------------------------------------------------------
+[server]
+# Max size for uploaded files in MB
+maxUploadSize = 200
+
+# Enable XSRF protection
+enableXsrfProtection = true
+
+# Enable CORS (Cross-Origin Resource Sharing)
+# Set to false for production
+enableCORS = false
+
+# Port number (default: 8501)
+# Only used for local development
+port = 8501
+
+# Automatically reload when code changes
+# Only used for local development
+runOnSave = true
+
+# Allow WebSocket compression
+enableWebsocketCompression = true
+
+# -------------------------------------------------------------------
+# BROWSER SETTINGS
+# -------------------------------------------------------------------
+[browser]
+# Whether to send usage statistics to Streamlit
+gatherUsageStats = false
+
+# Automatically open browser on startup (local only)
+serverAddress = "localhost"
+
+# -------------------------------------------------------------------
+# LOGGER SETTINGS
+# -------------------------------------------------------------------
+[logger]
+# Level of logging: 'error', 'warning', 'info', 'debug'
+level = "info"
+
+# Enable logging to file
+messageFormat = "%(asctime)s %(levelname)s: %(message)s"
+
+# -------------------------------------------------------------------
+# CLIENT SETTINGS
+# -------------------------------------------------------------------
+[client]
+# Whether to display the toolbar in development mode
+toolbarMode = "auto"
+
+# Display a warning when running in HTTP mode
+showErrorDetails = true
+
+# -------------------------------------------------------------------
+# RUNNER SETTINGS
+# -------------------------------------------------------------------
+[runner]
+# Number of seconds to wait before re-running the script
+magicEnabled = true
+
+# Install Python dependencies automatically
+installTracer = false
+
+# Fix matplotlib output
+fixMatplotlib = true
+
+# -------------------------------------------------------------------
+# DEPLOYMENT OPTIMIZATIONS
+# -------------------------------------------------------------------
+[deprecation]
+# Show deprecation warnings
+showPyplotGlobalUse = false
+
+# -------------------------------------------------------------------
+# GLOBAL SETTINGS
+# -------------------------------------------------------------------
+[global]
+# Development mode (set to false for production)
+developmentMode = false
+
+# Show warnings about deprecated features
+showWarningOnDirectExecution = false
+
+# Data frame serialization
+dataFrameSerialization = "legacy"
